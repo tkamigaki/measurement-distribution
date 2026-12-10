@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SHOT304GS>
+  <AxisNum>3</AxisNum>
+  <Interface>RS232C</Interface>
+  <BaudRate>9600</BaudRate>
+  <Delimit>CRLF</Delimit>
+  <GPIBAddr>8</GPIBAddr>
+  <Divide1>2</Divide1>
+  <Divide2>2</Divide2>
+  <Divide3>2</Divide3>
+  <Divide4>2</Divide4>
+  <ModeSel>Host</ModeSel>
+  <Origin1>true</Origin1>
+  <Origin2>true</Origin2>
+  <Origin3>true</Origin3>
+  <Origin4>true</Origin4>
+  <CommAck>true</CommAck>
+  <Cont1>Open</Cont1>
+  <Cont2>Open</Cont2>
+  <Cont3>Open</Cont3>
+  <Cont4>Open</Cont4>
+</SHOT304GS>

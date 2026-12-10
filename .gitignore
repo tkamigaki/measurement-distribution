@@ -1,0 +1,35 @@
+# =========================================================
+#  measurement-distribution
+# =========================================================
+
+# ===== 測定データ・解析結果（リポジトリには入れない）=====
+scan_*/
+continuous_*/
+onedata_*/
+result/
+*.zip
+
+# ===== MATLAB =====
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+
+# ===== Visual Studio / C#（測定プログラム用）=====
+.vs/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+*.user
+*.suo
+*.cache
+*.pdb
+# ※ PS4000Lib.dll / SHOT304GSLib.dll はビルドに必要なので measurement/lib/ に置いてコミットする
+
+# ===== OS =====
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
