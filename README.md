@@ -48,7 +48,7 @@ measurement-distribution/
 | Connect | ステージと PicoScope に接続（ランプが緑になる） |
 | ステージ手動移動 | MoveOrigin（機械原点），Move（um 単位で移動），Set Logical Origin（現在位置を論理原点に），Move to Logical Origin |
 | スキャン | スキャン面（XY / XZ / YZ），ScanStep・ScanWidth（um）を指定して Scan。中断ボタンで途中停止 |
-| 連続測定（1点） | 測定間隔（分）を指定して開始。終了ボタンで停止 |
+| 連続測定（1点） | 測定間隔（秒）を指定して開始。終了ボタンで停止 |
 | OneData | その場で 1 回だけ取得 |
 
 **ランプ**：灰＝未接続，緑＝待機中（測定可能），赤＝測定中。

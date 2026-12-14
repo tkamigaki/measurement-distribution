@@ -606,16 +606,16 @@ namespace _3axis_laser_V1
         {
             if (state != MeasState.Idle) return;
 
-            double intervalMin;
-            if (!double.TryParse(textBox_interval.Text, out intervalMin) || intervalMin <= 0)
+            double intervalSec;
+            if (!double.TryParse(textBox_interval.Text, out intervalSec) || intervalSec <= 0)
             {
-                MessageBox.Show("測定間隔は 0 より大きい数（分）で入力してください。");
+                MessageBox.Show("測定間隔は 0 より大きい数（秒）で入力してください。");
                 return;
             }
 
             DateTime t0 = DateTime.Now;
             string folder = CreateFolder("continuous", t0);
-            WriteSettings(folder, "Interval = " + intervalMin + " min\r\n");
+            WriteSettings(folder, "Interval = " + intervalSec + " s\r\n");
 
             lock (progressLock)
             {
@@ -633,7 +633,7 @@ namespace _3axis_laser_V1
             Exception error = null;
             try
             {
-                await Task.Run(() => RunContinuous(intervalMin, folder, tk));
+                await Task.Run(() => RunContinuous(intervalSec, folder, tk));
             }
             catch (Exception ex)
             {
@@ -656,9 +656,9 @@ namespace _3axis_laser_V1
         }
 
         // 測定スレッドで実行。開始直後に 1 回目を取り，以降は開始時刻から interval ごと
-        void RunContinuous(double intervalMin, string folder, CancellationToken tk)
+        void RunContinuous(double intervalSec, string folder, CancellationToken tk)
         {
-            TimeSpan interval = TimeSpan.FromMinutes(intervalMin);
+            TimeSpan interval = TimeSpan.FromSeconds(intervalSec);
             DateTime next = DateTime.Now;
 
             while (!tk.IsCancellationRequested)

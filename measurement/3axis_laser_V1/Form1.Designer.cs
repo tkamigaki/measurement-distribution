@@ -495,7 +495,7 @@
             this.textBox_interval.Name = "textBox_interval";
             this.textBox_interval.Size = new System.Drawing.Size(60, 19);
             this.textBox_interval.TabIndex = 1;
-            this.textBox_interval.Text = "60";
+            this.textBox_interval.Text = "10";
             //
             // label_interval_unit
             //
@@ -504,7 +504,7 @@
             this.label_interval_unit.Name = "label_interval_unit";
             this.label_interval_unit.Size = new System.Drawing.Size(17, 12);
             this.label_interval_unit.TabIndex = 2;
-            this.label_interval_unit.Text = "分";
+            this.label_interval_unit.Text = "秒";
             //
             // button_ContStart
             //
